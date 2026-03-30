@@ -24,8 +24,9 @@
         /// </summary>
         private void InitializeComponent() {
             components = new System.ComponentModel.Container();
+            ListViewItem listViewItem3 = new ListViewItem("");
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FrmUC_PaginaCatalogo));
-            listView1 = new ListView();
+            ListV_TabelaProduto = new ListView();
             Clm_ID = new ColumnHeader();
             Clm_Nome = new ColumnHeader();
             Clm_Tipo = new ColumnHeader();
@@ -36,18 +37,22 @@
             comboBox2 = new ComboBox();
             comboBox3 = new ComboBox();
             checkBox1 = new CheckBox();
-            button1 = new Button();
+            Btn_RemoverProduto = new Button();
+            button2 = new Button();
             SuspendLayout();
             // 
-            // listView1
+            // ListV_TabelaProduto
             // 
-            listView1.Columns.AddRange(new ColumnHeader[] { Clm_ID, Clm_Nome, Clm_Tipo, Clm_Preco });
-            listView1.Location = new Point(12, 39);
-            listView1.Name = "listView1";
-            listView1.Size = new Size(682, 305);
-            listView1.TabIndex = 0;
-            listView1.UseCompatibleStateImageBehavior = false;
-            listView1.View = View.Details;
+            ListV_TabelaProduto.Columns.AddRange(new ColumnHeader[] { Clm_ID, Clm_Nome, Clm_Tipo, Clm_Preco });
+            listViewItem3.Tag = "";
+            ListV_TabelaProduto.Items.AddRange(new ListViewItem[] { listViewItem3 });
+            ListV_TabelaProduto.Location = new Point(12, 39);
+            ListV_TabelaProduto.Name = "ListV_TabelaProduto";
+            ListV_TabelaProduto.Size = new Size(682, 305);
+            ListV_TabelaProduto.TabIndex = 0;
+            ListV_TabelaProduto.UseCompatibleStateImageBehavior = false;
+            ListV_TabelaProduto.View = View.Details;
+            ListV_TabelaProduto.MouseDown += ListV_TabelaProduto_MouseDown;
             // 
             // Clm_ID
             // 
@@ -74,7 +79,7 @@
             Btn_Adicionar.ImageAlign = ContentAlignment.MiddleRight;
             Btn_Adicionar.ImageKey = "mais.png";
             Btn_Adicionar.ImageList = imageList1;
-            Btn_Adicionar.Location = new Point(48, 352);
+            Btn_Adicionar.Location = new Point(24, 350);
             Btn_Adicionar.Name = "Btn_Adicionar";
             Btn_Adicionar.Padding = new Padding(0, 0, 5, 0);
             Btn_Adicionar.Size = new Size(207, 31);
@@ -90,6 +95,7 @@
             imageList1.TransparentColor = Color.Transparent;
             imageList1.Images.SetKeyName(0, "mais.png");
             imageList1.Images.SetKeyName(1, "menos.png");
+            imageList1.Images.SetKeyName(2, "pincel.png");
             // 
             // comboBox1
             // 
@@ -131,31 +137,46 @@
             checkBox1.Text = "Ordenar por ID";
             checkBox1.UseVisualStyleBackColor = true;
             // 
-            // button1
+            // Btn_RemoverProduto
             // 
-            button1.Font = new Font("Segoe UI", 9.5F);
-            button1.ImageAlign = ContentAlignment.MiddleRight;
-            button1.ImageKey = "menos.png";
-            button1.ImageList = imageList1;
-            button1.Location = new Point(427, 350);
-            button1.Name = "button1";
-            button1.Size = new Size(207, 31);
-            button1.TabIndex = 7;
-            button1.Text = "Remover produto Existente";
-            button1.UseVisualStyleBackColor = true;
-            button1.Click += button1_Click;
+            Btn_RemoverProduto.Font = new Font("Segoe UI", 9.5F);
+            Btn_RemoverProduto.ImageAlign = ContentAlignment.MiddleRight;
+            Btn_RemoverProduto.ImageKey = "menos.png";
+            Btn_RemoverProduto.ImageList = imageList1;
+            Btn_RemoverProduto.Location = new Point(470, 350);
+            Btn_RemoverProduto.Name = "Btn_RemoverProduto";
+            Btn_RemoverProduto.Size = new Size(207, 31);
+            Btn_RemoverProduto.TabIndex = 7;
+            Btn_RemoverProduto.Text = "Remover produto Existente";
+            Btn_RemoverProduto.UseVisualStyleBackColor = true;
+            Btn_RemoverProduto.Click += Btn_RemoverProduto_Click;
+            // 
+            // button2
+            // 
+            button2.Font = new Font("Segoe UI", 9.5F);
+            button2.ImageAlign = ContentAlignment.MiddleRight;
+            button2.ImageKey = "pincel.png";
+            button2.ImageList = imageList1;
+            button2.Location = new Point(246, 350);
+            button2.Name = "button2";
+            button2.Padding = new Padding(0, 0, 5, 0);
+            button2.Size = new Size(207, 31);
+            button2.TabIndex = 8;
+            button2.Text = "Editar produto Existente";
+            button2.UseVisualStyleBackColor = true;
             // 
             // FrmUC_PaginaCatalogo
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            Controls.Add(button1);
+            Controls.Add(button2);
+            Controls.Add(Btn_RemoverProduto);
             Controls.Add(checkBox1);
             Controls.Add(comboBox3);
             Controls.Add(comboBox2);
             Controls.Add(comboBox1);
             Controls.Add(Btn_Adicionar);
-            Controls.Add(listView1);
+            Controls.Add(ListV_TabelaProduto);
             Name = "FrmUC_PaginaCatalogo";
             Size = new Size(718, 392);
             ResumeLayout(false);
@@ -164,7 +185,7 @@
 
         #endregion
 
-        private ListView listView1;
+        private ListView ListV_TabelaProduto;
         private ColumnHeader Clm_ID;
         private ColumnHeader Clm_Nome;
         private ColumnHeader Clm_Tipo;
@@ -175,6 +196,7 @@
         private ComboBox comboBox3;
         private CheckBox checkBox1;
         private ImageList imageList1;
-        private Button button1;
+        private Button Btn_RemoverProduto;
+        private Button button2;
     }
 }

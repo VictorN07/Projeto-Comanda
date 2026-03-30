@@ -1,12 +1,17 @@
+using Projeto_Comanda.Folder_Frm_Comandas.CaixaDialogo;
 namespace Projeto_Comanda
 {
     public partial class Frm_Principal : Form {
-        FrmUC_Comanda uc1 = new FrmUC_Comanda();
-        FrmUC_PaginaCatalogo uc2 = new FrmUC_PaginaCatalogo();
-        FrmUC_PaginSobre uc4 = new FrmUC_PaginSobre();
+        FrmUC_MenuComandas uc1;
+        FrmUC_PaginaCatalogo uc2;
+        FrmUC_PaginSobre uc4;
         public Frm_Principal() {
             InitializeComponent();
+            uc1 = new FrmUC_MenuComandas(Pnl_Conteudo);
+            uc2 = new FrmUC_PaginaCatalogo();
+            uc4 = new FrmUC_PaginSobre();
             IniciarUserControls();
+
         }
 
         public void IniciarUserControls() {

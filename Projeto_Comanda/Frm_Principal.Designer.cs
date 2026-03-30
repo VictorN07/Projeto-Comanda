@@ -159,11 +159,11 @@
 
         private Panel panel1;
         private Panel panel2;
-        private Panel Pnl_Conteudo;
         private Label Lbl_Titulo;
         private Button Btn_Comandas;
         private Button Btn_Sobre;
         private Button Btn_Metricas;
         private Button Btn_Catalogo;
+        public Panel Pnl_Conteudo;
     }
 }

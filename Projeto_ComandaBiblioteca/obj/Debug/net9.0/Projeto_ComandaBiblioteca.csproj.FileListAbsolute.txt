@@ -1,0 +1,15 @@
+C:\Users\xvict\Desktop\Projeto_Comanda\Projeto_Comanda\Projeto_ComandaBiblioteca\bin\Debug\net9.0\Projeto_ComandaBiblioteca.deps.json
+C:\Users\xvict\Desktop\Projeto_Comanda\Projeto_Comanda\Projeto_ComandaBiblioteca\bin\Debug\net9.0\Projeto_ComandaBiblioteca.runtimeconfig.json
+C:\Users\xvict\Desktop\Projeto_Comanda\Projeto_Comanda\Projeto_ComandaBiblioteca\bin\Debug\net9.0\Projeto_ComandaBiblioteca.dll
+C:\Users\xvict\Desktop\Projeto_Comanda\Projeto_Comanda\Projeto_ComandaBiblioteca\bin\Debug\net9.0\Projeto_ComandaBiblioteca.pdb
+C:\Users\xvict\Desktop\Projeto_Comanda\Projeto_Comanda\Projeto_ComandaBiblioteca\obj\Debug\net9.0\Projeto_ComandaBiblioteca.csproj.AssemblyReference.cache
+C:\Users\xvict\Desktop\Projeto_Comanda\Projeto_Comanda\Projeto_ComandaBiblioteca\obj\Debug\net9.0\Projeto_ComandaBiblioteca.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\xvict\Desktop\Projeto_Comanda\Projeto_Comanda\Projeto_ComandaBiblioteca\obj\Debug\net9.0\Projeto_ComandaBiblioteca.AssemblyInfoInputs.cache
+C:\Users\xvict\Desktop\Projeto_Comanda\Projeto_Comanda\Projeto_ComandaBiblioteca\obj\Debug\net9.0\Projeto_ComandaBiblioteca.AssemblyInfo.cs
+C:\Users\xvict\Desktop\Projeto_Comanda\Projeto_Comanda\Projeto_ComandaBiblioteca\obj\Debug\net9.0\Projeto_ComandaBiblioteca.csproj.CoreCompileInputs.cache
+C:\Users\xvict\Desktop\Projeto_Comanda\Projeto_Comanda\Projeto_ComandaBiblioteca\obj\Debug\net9.0\Projeto_ComandaBiblioteca.sourcelink.json
+C:\Users\xvict\Desktop\Projeto_Comanda\Projeto_Comanda\Projeto_ComandaBiblioteca\obj\Debug\net9.0\Projeto_ComandaBiblioteca.dll
+C:\Users\xvict\Desktop\Projeto_Comanda\Projeto_Comanda\Projeto_ComandaBiblioteca\obj\Debug\net9.0\refint\Projeto_ComandaBiblioteca.dll
+C:\Users\xvict\Desktop\Projeto_Comanda\Projeto_Comanda\Projeto_ComandaBiblioteca\obj\Debug\net9.0\Projeto_ComandaBiblioteca.pdb
+C:\Users\xvict\Desktop\Projeto_Comanda\Projeto_Comanda\Projeto_ComandaBiblioteca\obj\Debug\net9.0\Projeto_ComandaBiblioteca.genruntimeconfig.cache
+C:\Users\xvict\Desktop\Projeto_Comanda\Projeto_Comanda\Projeto_ComandaBiblioteca\obj\Debug\net9.0\ref\Projeto_ComandaBiblioteca.dll

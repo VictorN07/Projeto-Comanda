@@ -1,3 +1,4 @@
+using Projeto_ComandaBiblioteca;
 namespace Projeto_Comanda
 {
     internal static class Program
@@ -11,7 +12,12 @@ namespace Projeto_Comanda
             // To customize application configuration such as set high DPI settings or default font,
             // see https://aka.ms/applicationconfiguration.
             ApplicationConfiguration.Initialize();
+            using (var db = new DataContext()) {
+                
+                db.Database.EnsureCreated();
+            }
             Application.Run(new Frm_Principal());
+
         }
     }
 }

@@ -1,11 +1,29 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
+    <Compile Update="Folder_Frm_Catalogo\CaixasDedialogo\Form_AdicionarProduto-Catalogo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Folder_Frm_Comandas\CaixaDialogo\FrmUC_MenuComandas_Auxiliar.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Folder_Frm_Comandas\CaixaDialogo\Frm_Pagamento-Comanda.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Folder_Frm_Comandas\FrmUC_MenuComandas.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Folder_Frm_Comandas\CaixaDialogo\Frm_AdicionarProduto-Comanda.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="Folder_Frm_Comandas\FrmUC_Comanda.cs">
       <SubType>UserControl</SubType>
     </Compile>
     <Compile Update="Folder_Frm_Comandas\FrmUC_Comanda-Produto.cs">
       <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Folder_Frm_Metricas\Frm_Metricas.cs">
+      <SubType>Form</SubType>
     </Compile>
     <Compile Update="Folder_Frm_Sobre\FrmUC_PaginSobre.cs">
       <SubType>UserControl</SubType>
