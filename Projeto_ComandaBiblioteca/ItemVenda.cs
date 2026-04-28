@@ -11,6 +11,6 @@ namespace Projeto_ComandaBiblioteca {
         public int ProdutoId { get; set; }
         public decimal ValorUnitario { get; set; }
         public int Quantidade { get; set; }
-        public decimal ValorSomado { get; set; }
+        public decimal ValorSomado { get; set; } //Valorunitario * quantidade
     }
 }

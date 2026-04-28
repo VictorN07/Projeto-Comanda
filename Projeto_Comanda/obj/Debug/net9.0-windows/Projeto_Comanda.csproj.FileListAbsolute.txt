@@ -68,4 +68,14 @@ C:\Users\xvict\Desktop\Projeto_Comanda\Projeto_Comanda\Projeto_Comanda\obj\Debug
 C:\Users\xvict\Desktop\Projeto_Comanda\Projeto_Comanda\Projeto_Comanda\obj\Debug\net9.0-windows\Projeto_Comanda.Folder_Frm_Comandas.CaixaDialogo.FrmUC_MenuComandas.resources
 C:\Users\xvict\Desktop\Projeto_Comanda\Projeto_Comanda\Projeto_Comanda\obj\Debug\net9.0-windows\Projeto_Comanda.Folder_Frm_Comandas.CaixaDialogo.FrmUC_MenuComandas_Auxiliar.resources
 C:\Users\xvict\Desktop\Projeto_Comanda\Projeto_Comanda\Projeto_Comanda\obj\Debug\net9.0-windows\Projeto_Comanda.Folder_Frm_Comandas.CaixaDialogo.Frm_Pagamento_Comanda.resources
-C:\Users\xvict\Desktop\Projeto_Comanda\Projeto_Comanda\Projeto_Comanda\obj\Debug\net9.0-windows\Projeto_Comanda.Folder_Frm_Metricas.Frm_Metricas.resources
+C:\Users\xvict\Desktop\Projeto_Comanda\Projeto_Comanda\Projeto_Comanda\obj\Debug\net9.0-windows\Projeto_Comanda.Folder_Frm_Metricas.FrmUC_Metricas.resources
+C:\Users\xvict\Desktop\Projeto_Comanda\Projeto_Comanda\Projeto_Comanda\bin\Debug\net9.0-windows\EPPlus.dll
+C:\Users\xvict\Desktop\Projeto_Comanda\Projeto_Comanda\Projeto_Comanda\bin\Debug\net9.0-windows\EPPlus.Interfaces.dll
+C:\Users\xvict\Desktop\Projeto_Comanda\Projeto_Comanda\Projeto_Comanda\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.dll
+C:\Users\xvict\Desktop\Projeto_Comanda\Projeto_Comanda\Projeto_Comanda\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\xvict\Desktop\Projeto_Comanda\Projeto_Comanda\Projeto_Comanda\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.Json.dll
+C:\Users\xvict\Desktop\Projeto_Comanda\Projeto_Comanda\Projeto_Comanda\bin\Debug\net9.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\xvict\Desktop\Projeto_Comanda\Projeto_Comanda\Projeto_Comanda\bin\Debug\net9.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\xvict\Desktop\Projeto_Comanda\Projeto_Comanda\Projeto_Comanda\bin\Debug\net9.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\xvict\Desktop\Projeto_Comanda\Projeto_Comanda\Projeto_Comanda\bin\Debug\net9.0-windows\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\xvict\Desktop\Projeto_Comanda\Projeto_Comanda\Projeto_Comanda\obj\Debug\net9.0-windows\Projeto_Comanda.Folder_Frm_Catalogo.CaixasDedialogo.Form_EditarProduto_Catalogo.resources

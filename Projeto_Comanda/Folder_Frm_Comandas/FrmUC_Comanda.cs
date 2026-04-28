@@ -55,6 +55,7 @@ namespace Projeto_Comanda {
 
         //Evento Adicionar novo produto a comanda
         private void Btn_Adicionar_Click(object sender, EventArgs e) {
+            if (!MetodosAuxiliaresDB.VerificaProdutosExistente(true)) return;
             FrmUC_Comanda_Produto uc = new FrmUC_Comanda_Produto();
             uc.Size = new Size(480, 58);
             uc.BotaoClicadoNoFilho += MeuUserControl_BotaoClicadoNoFilho!;
@@ -63,6 +64,9 @@ namespace Projeto_Comanda {
             DialogResult respostaAdicao = adicionar.ShowDialog();
             if (respostaAdicao == DialogResult.OK) {
                 FlowLP_ListaProdutos.Controls.Add(uc);
+            } else if (adicionar.DialogResult == DialogResult.Cancel) {
+                uc.ValorAlterado -= ValorTotalAlterado!;
+                uc.BotaoClicadoNoFilho -= MeuUserControl_BotaoClicadoNoFilho;
             }
             ReorganizarComanda();
         }
@@ -130,8 +134,7 @@ namespace Projeto_Comanda {
                         });
                     }
                     if (MetodosDePagamentos.Count > 0) {
-                        foreach (var metodos in MetodosDePagamentos) {
-                            metodos.VendaId = vendaComanda.Id;
+                        foreach (PagamentosVenda metodos in MetodosDePagamentos) {
                             vendaComanda.MetodosDePagamento.Add(metodos);
                         }
                     } else if (MetodosDePagamentos.Count == 0) {
@@ -143,6 +146,7 @@ namespace Projeto_Comanda {
                     db.Vendas.Add(vendaComanda);
                     db.SaveChanges();
                     FecharComanda?.Invoke(this, EventArgs.Empty);
+                    ComunicadorFormularios.NotificarFinalizacaoDePedido(e);
                     this.Dispose();
                 }
             }

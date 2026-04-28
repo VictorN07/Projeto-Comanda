@@ -4,6 +4,9 @@
     <Compile Update="Folder_Frm_Catalogo\CaixasDedialogo\Form_AdicionarProduto-Catalogo.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="Folder_Frm_Catalogo\CaixasDedialogo\Form_EditarProduto-Catalogo.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="Folder_Frm_Comandas\CaixaDialogo\FrmUC_MenuComandas_Auxiliar.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -22,8 +25,8 @@
     <Compile Update="Folder_Frm_Comandas\FrmUC_Comanda-Produto.cs">
       <SubType>UserControl</SubType>
     </Compile>
-    <Compile Update="Folder_Frm_Metricas\Frm_Metricas.cs">
-      <SubType>Form</SubType>
+    <Compile Update="Folder_Frm_Metricas\FrmUC_Metricas.cs">
+      <SubType>UserControl</SubType>
     </Compile>
     <Compile Update="Folder_Frm_Sobre\FrmUC_PaginSobre.cs">
       <SubType>UserControl</SubType>

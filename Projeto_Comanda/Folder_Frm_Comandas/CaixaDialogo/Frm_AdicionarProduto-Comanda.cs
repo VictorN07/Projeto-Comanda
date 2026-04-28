@@ -21,6 +21,7 @@ namespace Projeto_Comanda.Folder_Frm_Comandas.CaixaDialogo {
         }
 
         private void CarregarCategorias() {
+            bool verificar = true;
             using (var db = new DataContext()) {
                 var listaCategoria = db.Produtos.ToList();
                 if(listaCategoria.Count > 0) {
@@ -29,13 +30,18 @@ namespace Projeto_Comanda.Folder_Frm_Comandas.CaixaDialogo {
                     CmbB_Produtos.SelectedIndex = -1;
                 } else {
                     MessageBox.Show("Opa! Parece que você não tem produto registrado, Por favor adicione um produto antes de começar!", "Aviso", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                    this.Close();
+                    this.DialogResult = DialogResult.No;
+                    verificar = false;
                 }
-                
             }
+            if (verificar == false) {
+                this.Close();
+            }
+            
         }
 
         private void Btn_Cancelar_Click(object sender, EventArgs e) {
+            this.DialogResult = DialogResult.Cancel;
             this.Close();
         }
 

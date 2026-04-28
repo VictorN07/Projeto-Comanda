@@ -1,4 +1,5 @@
 ﻿using Projeto_Comanda.Folder_Frm_Catalogo;
+using Projeto_Comanda.Folder_Frm_Catalogo.CaixasDedialogo;
 using Projeto_ComandaBiblioteca;
 using System;
 using System.Collections.Generic;
@@ -12,7 +13,7 @@ using System.Windows.Forms;
 
 namespace Projeto_Comanda {
     public partial class FrmUC_PaginaCatalogo : UserControl {
-        ListViewHitTestInfo ProdutoSelecionado ;
+        ListViewHitTestInfo ProdutoSelecionado;
         public FrmUC_PaginaCatalogo() {
             InitializeComponent();
             CarregarTabela();
@@ -31,10 +32,6 @@ namespace Projeto_Comanda {
                     ListV_TabelaProduto.Items.Add(linha);
                 }
             }
-        }
-
-        private void comboBox2_SelectedIndexChanged(object sender, EventArgs e) {
-
         }
 
         private void Btn_Adicionar_Click(object sender, EventArgs e) {
@@ -56,7 +53,7 @@ namespace Projeto_Comanda {
         private void AlterarCorObjetoSelecionado() {
             ProdutoSelecionado.Item.BackColor = Color.AntiqueWhite;
             foreach (ListViewItem produtos in ListV_TabelaProduto.Items) {
-                if(produtos != ProdutoSelecionado.Item) {
+                if (produtos != ProdutoSelecionado.Item) {
                     produtos.BackColor = Color.White;
                 }
             }
@@ -82,6 +79,23 @@ namespace Projeto_Comanda {
 
                 }
             } else MessageBox.Show("Selecione um produto antes de tentar removelo", "Aviso", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+        }
+
+        private void Btn_EditarProduto_Click(object sender, EventArgs e) {
+            if (ProdutoSelecionado != null) {
+                using (DataContext db = new DataContext()) {
+                    var produto = db.Produtos.Find(int.Parse(ProdutoSelecionado.Item.Text));
+                    Form_EditarProduto_Catalogo editarProduto = new Form_EditarProduto_Catalogo(produto);
+                    editarProduto.ShowDialog();
+                    if (editarProduto.DialogResult == DialogResult.OK) {
+                        MessageBox.Show("Produto Editado com Sucesso!", "Concluido", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                        CarregarTabela();
+                    }
+                }
+            } else {
+                MessageBox.Show("Ops!! Por favor selecione um produto antes de editar!", "Aviso", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+
+            }
         }
     }
 }

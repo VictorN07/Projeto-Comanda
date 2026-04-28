@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 namespace Projeto_ComandaBiblioteca {
     public class PagamentosVenda {
         public int Id { get; set; }
-        public int VendaId { get; set; } 
+        public int VendasId { get; set; } 
         public string ?Metodo { get; set; }
         public decimal Valor { get; set; }
 

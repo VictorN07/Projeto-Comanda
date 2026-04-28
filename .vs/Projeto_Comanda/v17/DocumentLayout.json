@@ -3,20 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\xvict\\Desktop\\Projeto_Comanda\\Projeto_Comanda\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{60AF5F6E-D860-4624-8088-774BE1C12D37}|Projeto_Comanda\\Projeto_Comanda.csproj|c:\\users\\xvict\\desktop\\projeto_comanda\\projeto_comanda\\projeto_comanda\\folder_frm_catalogo\\frmuc_paginacatalogo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{60AF5F6E-D860-4624-8088-774BE1C12D37}|Projeto_Comanda\\Projeto_Comanda.csproj|solutionrelative:projeto_comanda\\folder_frm_catalogo\\frmuc_paginacatalogo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{60AF5F6E-D860-4624-8088-774BE1C12D37}|Projeto_Comanda\\Projeto_Comanda.csproj|c:\\users\\xvict\\desktop\\projeto_comanda\\projeto_comanda\\projeto_comanda\\folder_frm_metricas\\frmuc_metricas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{60AF5F6E-D860-4624-8088-774BE1C12D37}|Projeto_Comanda\\Projeto_Comanda.csproj|solutionrelative:projeto_comanda\\folder_frm_metricas\\frmuc_metricas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{60AF5F6E-D860-4624-8088-774BE1C12D37}|Projeto_Comanda\\Projeto_Comanda.csproj|c:\\users\\xvict\\desktop\\projeto_comanda\\projeto_comanda\\projeto_comanda\\folder_frm_catalogo\\frmuc_paginacatalogo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{60AF5F6E-D860-4624-8088-774BE1C12D37}|Projeto_Comanda\\Projeto_Comanda.csproj|solutionrelative:projeto_comanda\\folder_frm_catalogo\\frmuc_paginacatalogo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9D380CBB-974A-4813-8DB1-C7EED02A53ED}|Projeto_ComandaBiblioteca\\Projeto_ComandaBiblioteca.csproj|c:\\users\\xvict\\desktop\\projeto_comanda\\projeto_comanda\\projeto_comandabiblioteca\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9D380CBB-974A-4813-8DB1-C7EED02A53ED}|Projeto_ComandaBiblioteca\\Projeto_ComandaBiblioteca.csproj|solutionrelative:projeto_comandabiblioteca\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{60AF5F6E-D860-4624-8088-774BE1C12D37}|Projeto_Comanda\\Projeto_Comanda.csproj|c:\\users\\xvict\\desktop\\projeto_comanda\\projeto_comanda\\projeto_comanda\\folder_frm_metricas\\frmuc_metricas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60AF5F6E-D860-4624-8088-774BE1C12D37}|Projeto_Comanda\\Projeto_Comanda.csproj|solutionrelative:projeto_comanda\\folder_frm_metricas\\frmuc_metricas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{60AF5F6E-D860-4624-8088-774BE1C12D37}|Projeto_Comanda\\Projeto_Comanda.csproj|c:\\users\\xvict\\desktop\\projeto_comanda\\projeto_comanda\\projeto_comanda\\folder_frm_comandas\\frmuc_comanda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{60AF5F6E-D860-4624-8088-774BE1C12D37}|Projeto_Comanda\\Projeto_Comanda.csproj|solutionrelative:projeto_comanda\\folder_frm_comandas\\frmuc_comanda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60AF5F6E-D860-4624-8088-774BE1C12D37}|Projeto_Comanda\\Projeto_Comanda.csproj|c:\\users\\xvict\\desktop\\projeto_comanda\\projeto_comanda\\projeto_comanda\\folder_frm_comandas\\caixadialogo\\frm_adicionarproduto-comanda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60AF5F6E-D860-4624-8088-774BE1C12D37}|Projeto_Comanda\\Projeto_Comanda.csproj|solutionrelative:projeto_comanda\\folder_frm_comandas\\caixadialogo\\frm_adicionarproduto-comanda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60AF5F6E-D860-4624-8088-774BE1C12D37}|Projeto_Comanda\\Projeto_Comanda.csproj|c:\\users\\xvict\\desktop\\projeto_comanda\\projeto_comanda\\projeto_comanda\\folder_frm_catalogo\\frmuc_paginacatalogo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60AF5F6E-D860-4624-8088-774BE1C12D37}|Projeto_Comanda\\Projeto_Comanda.csproj|solutionrelative:projeto_comanda\\folder_frm_catalogo\\frmuc_paginacatalogo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60AF5F6E-D860-4624-8088-774BE1C12D37}|Projeto_Comanda\\Projeto_Comanda.csproj|c:\\users\\xvict\\desktop\\projeto_comanda\\projeto_comanda\\projeto_comanda\\folder_frm_catalogo\\caixasdedialogo\\form_editarproduto-catalogo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60AF5F6E-D860-4624-8088-774BE1C12D37}|Projeto_Comanda\\Projeto_Comanda.csproj|solutionrelative:projeto_comanda\\folder_frm_catalogo\\caixasdedialogo\\form_editarproduto-catalogo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,7 +34,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -34,54 +42,80 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "FrmUC_Comanda.cs",
-              "DocumentMoniker": "C:\\Users\\xvict\\Desktop\\Projeto_Comanda\\Projeto_Comanda\\Projeto_Comanda\\Folder_Frm_Comandas\\FrmUC_Comanda.cs",
-              "RelativeDocumentMoniker": "Projeto_Comanda\\Folder_Frm_Comandas\\FrmUC_Comanda.cs",
-              "ToolTip": "C:\\Users\\xvict\\Desktop\\Projeto_Comanda\\Projeto_Comanda\\Projeto_Comanda\\Folder_Frm_Comandas\\FrmUC_Comanda.cs",
-              "RelativeToolTip": "Projeto_Comanda\\Folder_Frm_Comandas\\FrmUC_Comanda.cs",
-              "ViewState": "AgIAACkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "FrmUC_Metricas.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\xvict\\Desktop\\Projeto_Comanda\\Projeto_Comanda\\Projeto_Comanda\\Folder_Frm_Metricas\\FrmUC_Metricas.cs",
+              "RelativeDocumentMoniker": "Projeto_Comanda\\Folder_Frm_Metricas\\FrmUC_Metricas.cs",
+              "ToolTip": "C:\\Users\\xvict\\Desktop\\Projeto_Comanda\\Projeto_Comanda\\Projeto_Comanda\\Folder_Frm_Metricas\\FrmUC_Metricas.cs [Projeto]",
+              "RelativeToolTip": "Projeto_Comanda\\Folder_Frm_Metricas\\FrmUC_Metricas.cs [Projeto]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-30T00:43:02.043Z",
+              "WhenOpened": "2026-04-28T05:14:28.824Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmUC_Metricas.cs",
+              "DocumentMoniker": "C:\\Users\\xvict\\Desktop\\Projeto_Comanda\\Projeto_Comanda\\Projeto_Comanda\\Folder_Frm_Metricas\\FrmUC_Metricas.cs",
+              "RelativeDocumentMoniker": "Projeto_Comanda\\Folder_Frm_Metricas\\FrmUC_Metricas.cs",
+              "ToolTip": "C:\\Users\\xvict\\Desktop\\Projeto_Comanda\\Projeto_Comanda\\Projeto_Comanda\\Folder_Frm_Metricas\\FrmUC_Metricas.cs",
+              "RelativeToolTip": "Projeto_Comanda\\Folder_Frm_Metricas\\FrmUC_Metricas.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAADwv3gAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T05:13:30.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Frm_AdicionarProduto-Comanda.cs",
+              "DocumentMoniker": "C:\\Users\\xvict\\Desktop\\Projeto_Comanda\\Projeto_Comanda\\Projeto_Comanda\\Folder_Frm_Comandas\\CaixaDialogo\\Frm_AdicionarProduto-Comanda.cs",
+              "RelativeDocumentMoniker": "Projeto_Comanda\\Folder_Frm_Comandas\\CaixaDialogo\\Frm_AdicionarProduto-Comanda.cs",
+              "ToolTip": "C:\\Users\\xvict\\Desktop\\Projeto_Comanda\\Projeto_Comanda\\Projeto_Comanda\\Folder_Frm_Comandas\\CaixaDialogo\\Frm_AdicionarProduto-Comanda.cs",
+              "RelativeToolTip": "Projeto_Comanda\\Folder_Frm_Comandas\\CaixaDialogo\\Frm_AdicionarProduto-Comanda.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowCsAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T05:08:27.133Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Produto.cs",
-              "DocumentMoniker": "C:\\Users\\xvict\\Desktop\\Projeto_Comanda\\Projeto_Comanda\\Projeto_ComandaBiblioteca\\Produto.cs",
-              "RelativeDocumentMoniker": "Projeto_ComandaBiblioteca\\Produto.cs",
-              "ToolTip": "C:\\Users\\xvict\\Desktop\\Projeto_Comanda\\Projeto_Comanda\\Projeto_ComandaBiblioteca\\Produto.cs",
-              "RelativeToolTip": "Projeto_ComandaBiblioteca\\Produto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "FrmUC_Comanda.cs",
+              "DocumentMoniker": "C:\\Users\\xvict\\Desktop\\Projeto_Comanda\\Projeto_Comanda\\Projeto_Comanda\\Folder_Frm_Comandas\\FrmUC_Comanda.cs",
+              "RelativeDocumentMoniker": "Projeto_Comanda\\Folder_Frm_Comandas\\FrmUC_Comanda.cs",
+              "ToolTip": "C:\\Users\\xvict\\Desktop\\Projeto_Comanda\\Projeto_Comanda\\Projeto_Comanda\\Folder_Frm_Comandas\\FrmUC_Comanda.cs",
+              "RelativeToolTip": "Projeto_Comanda\\Folder_Frm_Comandas\\FrmUC_Comanda.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAkwDkAAAA+AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-30T00:34:44.727Z",
+              "WhenOpened": "2026-04-28T05:08:10.416Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 5,
+              "Title": "Form_EditarProduto-Catalogo.cs",
+              "DocumentMoniker": "C:\\Users\\xvict\\Desktop\\Projeto_Comanda\\Projeto_Comanda\\Projeto_Comanda\\Folder_Frm_Catalogo\\CaixasDedialogo\\Form_EditarProduto-Catalogo.cs",
+              "RelativeDocumentMoniker": "Projeto_Comanda\\Folder_Frm_Catalogo\\CaixasDedialogo\\Form_EditarProduto-Catalogo.cs",
+              "ToolTip": "C:\\Users\\xvict\\Desktop\\Projeto_Comanda\\Projeto_Comanda\\Projeto_Comanda\\Folder_Frm_Catalogo\\CaixasDedialogo\\Form_EditarProduto-Catalogo.cs",
+              "RelativeToolTip": "Projeto_Comanda\\Folder_Frm_Catalogo\\CaixasDedialogo\\Form_EditarProduto-Catalogo.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAmwFIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T05:03:40.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "FrmUC_PaginaCatalogo.cs",
               "DocumentMoniker": "C:\\Users\\xvict\\Desktop\\Projeto_Comanda\\Projeto_Comanda\\Projeto_Comanda\\Folder_Frm_Catalogo\\FrmUC_PaginaCatalogo.cs",
               "RelativeDocumentMoniker": "Projeto_Comanda\\Folder_Frm_Catalogo\\FrmUC_PaginaCatalogo.cs",
               "ToolTip": "C:\\Users\\xvict\\Desktop\\Projeto_Comanda\\Projeto_Comanda\\Projeto_Comanda\\Folder_Frm_Catalogo\\FrmUC_PaginaCatalogo.cs",
               "RelativeToolTip": "Projeto_Comanda\\Folder_Frm_Catalogo\\FrmUC_PaginaCatalogo.cs",
-              "ViewState": "AgIAACwAAAAAAAAAAAAIwFEAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAmwFwAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-29T13:45:05.748Z",
+              "WhenOpened": "2026-04-28T05:02:58.929Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "FrmUC_PaginaCatalogo.cs [Projeto]",
-              "DocumentMoniker": "C:\\Users\\xvict\\Desktop\\Projeto_Comanda\\Projeto_Comanda\\Projeto_Comanda\\Folder_Frm_Catalogo\\FrmUC_PaginaCatalogo.cs",
-              "RelativeDocumentMoniker": "Projeto_Comanda\\Folder_Frm_Catalogo\\FrmUC_PaginaCatalogo.cs",
-              "ToolTip": "C:\\Users\\xvict\\Desktop\\Projeto_Comanda\\Projeto_Comanda\\Projeto_Comanda\\Folder_Frm_Catalogo\\FrmUC_PaginaCatalogo.cs [Projeto]",
-              "RelativeToolTip": "Projeto_Comanda\\Folder_Frm_Catalogo\\FrmUC_PaginaCatalogo.cs [Projeto]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-29T13:45:00.889Z",
-              "EditorCaption": " [Projeto]"
             }
           ]
         }
